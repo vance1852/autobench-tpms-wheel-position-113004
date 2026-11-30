@@ -1,10 +1,10 @@
-# 座舱振感试验的串扰辨别与并行体验台分派
+# 轮组换位后的胎压探头定位与告警接续
 
 fixtures/program.txt 保存源声明或示例规程。fixtures/records.json 保存与之对应的合成工位或业务记录。
 
 ## 交换约定
 
-pattern 是合成节拍。driven 为实际输入。range 为闭测量区间，span 半开。同一个 floorFamily 的探头不代表独立消除共同干扰。
+rotated 是某轮设备已经实际旋转，pulses 为同窗候选探头。active-map 是车端读回。alert-shown 表示实际显示，压力区间如跨阈值需保留不确定。
 
 ## 读取资料
 
